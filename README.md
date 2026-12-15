@@ -26,8 +26,9 @@
     <summary>about me</summary>
 <div align="center">
   <p> matthew / march </p>
-  <p> he/ask pronouns </p>
+  <p> he/h?m/ask pronouns </p>
   <p> transmasc butchboy </p>
+<p> plural. that's all you get to know. </p>
   
   [info](https://pronouns.cc/@vampiricrequiem)
 </div>
