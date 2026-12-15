@@ -8,7 +8,7 @@
 </details>
 </div>
 
-<p align=center> <img src="https://i.postimg.cc/26XGcBnv/loustat.png" height=452 width=640> </p>
+slowly reworking this lol...
   
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
