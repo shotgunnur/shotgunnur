@@ -8,7 +8,7 @@
 </details>
 </div>
 
-<div align=center> <img src="https://i.postimg.cc/B698nCbS/af51b728fec4f7018cdf0080bbb561ef.jpg">
+<div align=center> <img src="https://i.postimg.cc/B698nCbS/af51b728fec4f7018cdf0080bbb561ef.jpg" width="400" height="400">
   </div>
   
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 <div align = "center">
   
-  ![](https://komarev.com/ghpvc/?username=shotgunnur&style=plastic&color=A82020&label=+++Théâtre+des+Vampires+++)
+  ![](https://komarev.com/ghpvc/?username=shotgunnur&style=plastic&color=A82020&label=+++the+earth+is+hungry+++)
   </div>
 
 <div align=center>
