@@ -8,7 +8,7 @@
 </details>
 </div>
 
-<div align=center> <img src="https://i.postimg.cc/2SrQ1WCd/image-2026-12-14-201611734.png">
+<div align=center> <img src="https://i.postimg.cc/B698nCbS/af51b728fec4f7018cdf0080bbb561ef.jpg">
   </div>
   
 <p align="center">
